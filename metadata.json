@@ -1,0 +1,6 @@
+{
+  "name": "S K Family Restaurant",
+  "description": "Family dining and fresh flavors on Dumari Road, Chirki, Giridih, Jharkhand. Browse the menu, view gallery, read reviews, and find us on the satellite map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
